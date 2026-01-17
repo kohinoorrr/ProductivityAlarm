@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Productivity Alarm</string>
+    <string name="accessibility_service_description">This service is used to capture the URL from your web browser to help track time spent on distracting websites.</string>
+</resources>
